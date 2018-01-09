@@ -17,10 +17,10 @@ Para el desarrollo del proyecto hemos llegado a un acuerdo para especificar cada
 
 -	Entorno de desarrollo: describimos el entorno de desarrollo utilizado, la versión usada y el procedimiento para instalar el sistema para que tenga funcionabilidad con el resto de subsistemas. Hemos usado:
 
-* Lenguaje/Herramienta: Plugin para Eclipse Neon.3 (4.6.3) de Python 2.7, Django 1.11, Django REST API
-* Sistema de gestión de bibliotecas: pip
-* Bibliotecas: MySQL, Django REST API
-* Necesita Base de datos: Sí (MySQL)
+** Lenguaje/Herramienta: Plugin para Eclipse Neon.3 (4.6.3) de Python 2.7, Django 1.11, Django REST API
+** Sistema de gestión de bibliotecas: pip
+** Bibliotecas: MySQL, Django REST API
+** Necesita Base de datos: Sí (MySQL)
 
 
  
