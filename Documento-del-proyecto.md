@@ -17,10 +17,10 @@ Para el desarrollo del proyecto hemos llegado a un acuerdo para especificar cada
 
 -	Entorno de desarrollo: describimos el entorno de desarrollo utilizado, la versión usada y el procedimiento para instalar el sistema para que tenga funcionabilidad con el resto de subsistemas. Hemos usado:
 
-o	Lenguaje/Herramienta: Plugin para Eclipse Neon.3 (4.6.3) de Python 2.7, Django 1.11, Django REST API
-o	Sistema de gestión de bibliotecas: pip
-o	Bibliotecas: MySQL, Django REST API
-o	Necesita Base de datos: Sí (MySQL)
+* Lenguaje/Herramienta: Plugin para Eclipse Neon.3 (4.6.3) de Python 2.7, Django 1.11, Django REST API
+* Sistema de gestión de bibliotecas: pip
+* Bibliotecas: MySQL, Django REST API
+* Necesita Base de datos: Sí (MySQL)
 
 
  
@@ -38,19 +38,19 @@ o	Necesita Base de datos: Sí (MySQL)
 
 
 El sistema a desarrollar consta de varios subsistemas que se dividen por cada grupo de clase formado en el aula, éstos son los subsistemas y enlaces a la wiki de la asignatura:
-	Equipo de integración general - 17_18 - G2
-	Gestión del programa - 17_18 - G2
-	Gestión del registro - 17_18 - G2
-	Gestión de visualización del programa - 17_18 - G2
-	Gestión de integración con redes sociales - 17_18 - G2
-	Autenticación - 17_18 - G2
-	Administración de votaciones - 17_18 - G2
-	Administración de censos - 17_18 - G2
-	Cabina de votaciones - 17_18 - G2
-	Cabina de telegram - 17_18 - G2
-	Almacenamiento de votos - 17_18 - G2
-	Recuento de votos - 17_18 - G2
-	Visualización de resultados - 17_18 - G2
+* Equipo de integración general - 17_18 - G2
+* Gestión del programa - 17_18 - G2
+* Gestión del registro - 17_18 - G2
+* Gestión de visualización del programa - 17_18 - G2
+* Gestión de integración con redes sociales - 17_18 - G2
+* Autenticación - 17_18 - G2
+* Administración de votaciones - 17_18 - G2
+* Administración de censos - 17_18 - G2
+* Cabina de votaciones - 17_18 - G2
+* Cabina de telegram - 17_18 - G2
+* Almacenamiento de votos - 17_18 - G2
+* Recuento de votos - 17_18 - G2
+* Visualización de resultados - 17_18 - G2
 
 Nosotros nos encargaremos del subsistema de AUTENTICACIÓN, que consiste en la autenticación de los usuarios para acceder al sistema y poder realizar varias operaciones. 
 También somos los encargados de realizar el registro de usuarios para los que no estén registrados en el sistema.
