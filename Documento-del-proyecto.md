@@ -60,7 +60,27 @@ También somos los encargados de realizar el registro de usuarios para los que n
 
 
 ## Descripción del sistema
-se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto descriptiva como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
+Nuestro grupo se encargará del subsistema de Autenticación para el portal del congreso US.
+
+El subsistema se encargará principalmente de dar acceso a los usuarios ya existentes y realizar un registro para los nuevos usuarios que quieran acceder al sistema de votación. Así como la recuperación de la contraseña si a un usuario se le olvida.
+
+ 
+La ventana principal del subsistema de autenticación es un formulario que nos pide el usuario y la contraseña, que tendrá que estar previamente registrado en el sistema. También hay dos enlaces que ahora veremos.
+![](https://drive.google.com/drive/folders/1EAHe5So5U6_oS4Yvnesf8JZ5jHm5TrKW)
+
+Una vez autenticado se guardan dos cookies en el sistema, una con identificador “user”, donde guarda el nombre de usuario autenticado y otra con el identificador “token” en la que se almacenará un token generado a partir de su nombre de usuario y contraseña.(Texto recogido de la memoria del año anterior).
+
+
+Nuestro subsistema ofrece una API REST con peticiones GET para la verificación del usuario autenticado sea correcta. Las peticiones tienen el siguiente formato:
+
+ 
+
+Registro en el sistema
+Nuestro subsistema ofrece también un registro para usuarios no registrados, donde se les solicita una serie de datos.
+
+Recuperar contraseña
+El subsistema ofrece la opción de si a un usuario se le olvidó la clave poder recuperarla. Lo que hace es llevarte a un formulario donde introduciremos el email asociado a esa cuenta. Nos llegara un correo con un enlace para cambiar la contraseña y listo.
+
 
 ## Planificación del proyecto
 se presentará la planificación del trabajo y qué tareas se han hecho. Haciendo hincapié en el reparto de tareas. Es importante que estén explícitas las iteraciones funcionales que se han realizado por parte de los miembro del equipo. Tenga muy en cuenta lo expresado en la sección 2.2.2 del enunciado del proyecto en cuánto a división de tareas. Recuerde que también entregará el diario del grupo por lo que no es necesario que aquí detalle lo que va en ese entregable.
