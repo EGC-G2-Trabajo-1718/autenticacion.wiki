@@ -1,5 +1,13 @@
 ## Resumen
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Un buen resumen contendrá el problema que se ha tratado, por qué es un problema importante, la solución que se ha planteado, por qué es una buena solución y algunas conclusiones del trabajo. No suele exceder los 600 caracteres.
+En este resumen vamos a describir como se ha llevado a cabo el proyecto de la asignatura de Evolución y Gestión de la Configuración (EGC).
+El proyecto  general consiste en integrar varios subsistemas para ofrecer una herramienta de voto online.
+Al inicio del curso se propusieron todos los subsistemas que son necesario para llevar acabo la aplicación online de votos. Dando a elegir a cada grupo un subsistema.
+Cada subsistema engloba un proyecto ya definido del año anterior, dando a elegir a cada grupo, coger dicho proyecto o realizar uno nuevo desde el principio.
+Nuestro grupo a elegido hacerlo desde el principio, ofreciendo al sistema de votación una login para el acceso al sistema y un registro de usuarios. El objetivo principal es integrarnos con los demás subsistemas y hacer funcionar el sistema de votación en su totalidad.
+Para lograr dicho objetivo cada grupo con su subsistema deberá comunicarse y coordinarse con otros subsistemas que sean necesarios.
+Nuestro grupo de trabajo ha valorado y tomado decisiones tanto internamente cómo con los demás grupos de los demás subsistemas teniendo que establecer procesos y herramientas ya constituidas para crear políticas de trabajo y seguir unas pautas para el desarrollo de nuestro subsistema y para la integración con los demás subsistemas.
+Para ello hemos seguido las clases de teoría y las prácticas de la asignatura y además se han aportado herramientas de gestión de código, gestión de incidencias y depuración para desarrollar nuestro subsistema y poder realizar la integración continua con los demás subsistemas.
+
 
 ## Introducción y contexto
 Se pondrá en contexto el proyecto elegido y los aspectos fundamentales para entender el resto del documento. La introducción es como un resumen ampliado.
