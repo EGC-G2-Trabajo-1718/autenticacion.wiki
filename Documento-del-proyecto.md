@@ -119,4 +119,10 @@ se dará un esquema de cómo se conectan las herramientas que se usan en el proy
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
 ## Conclusiones y trabajo futuro
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+Con el presente trabajo hemos aprendido principalmente a trabajar de forma coordinada con un gran número de personas, pues no solamente hemos tenido que trabajar codo a codo todos los miembros del grupo, sino que también hemos tenido que ponernos de acuerdo con el resto de grupos de la clase.
+
+Por otro lado, la experiencia realizando el trabajo nos ha ayudado a ser más autodidactas, pues hemos tenido que aprender muchas nuevas tecnologías (algunas elegidas por nosotros y otras impuestas desde otros grupos) de forma autónoma.
+
+Además, hemos conocido a fondo una herramienta muy útil e indispensable para gestionar los trabajos, GitHub, la cual nos permite una gestión del código y de las incidencias de forma mucho más profesional y eficiente de lo que veníamos haciéndolo anteriormente. También nos ha proporcionado un control del estado del proyecto y de los errores que nos han ido surgiendo, los cuales hemos detallado en las issues para no tener que volver a solucionarlos en un futuro, algo que nos ha servido para ahorrar tiempo.
+
+Los aspectos que creemos que serían útiles implementar en un futuro, es la posibilidad de añadir códigos captcha, lo cual aumenta la seguridad e impide el acceso a bots. Además sería de utilidad implementar la posibilidad de autenticarse a través de redes sociales, como por ejemplo Facebook, pues sería mucho más sencillo para el usuario utilizar su cuenta ya existente, que tener que crear una nueva cuenta.
