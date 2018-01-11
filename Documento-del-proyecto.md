@@ -83,7 +83,7 @@ El subsistema ofrece la opción de si a un usuario se le olvidó la clave poder 
 
 
 ## Planificación del proyecto
-se presentará la planificación del trabajo y qué tareas se han hecho. Haciendo hincapié en el reparto de tareas. Es importante que estén explícitas las iteraciones funcionales que se han realizado por parte de los miembro del equipo. Tenga muy en cuenta lo expresado en la sección 2.2.2 del enunciado del proyecto en cuánto a división de tareas. Recuerde que también entregará el diario del grupo por lo que no es necesario que aquí detalle lo que va en ese entregable.
+Para la planificación del proyecto hemos realizado al principio de cada Milestone una reunión para poner en común todas las tareas a realizar en ese Milestone, asignarlas a los miembros del equipo para que finalmente que el coordinador del grupo las suba como issue en GitHub.
 
 ## Entorno de desarrollo
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo.
