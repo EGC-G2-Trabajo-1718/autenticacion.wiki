@@ -109,10 +109,17 @@ se explicarán los procesos, técnicas y herramientas para la gestión de la con
 ## Gestión de liberaciones, despliegue y entregas
 se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
 
-* Proceso definido para las liberaciones
-* Proceso definido para el despliegue
-* Proceso definido para las entregas
-* Política de nombrado e identificación de los entregables.
+* Proceso definido para las liberaciones: Hemos utilizado GitHub con una rama por cada miembro del equipo y dos ramas generales llamadas dev y master. En la rama dev se comprueba el proyecto pasándole las pruebas definidas anteriormente y en master se sube el proyecto con las pruebas realizadas con éxito. Para realizar una liberación de una versión estable utilizamos el objeto "tag" que nos proporciona git de manera que "taggeamos" el commit de la rama master que consideremos que sea la versión estable de nuestro sistema.
+
+* Proceso definido para el despliegue: Hemos utilizado la herramienta Docker para realizar el despliegue de manera local y en remoto. Los pasos para ejecutar nuestro proyecto en local con Docker son los siguientes: 
+  * $ sudo docker-compose build
+  * $ sudo docker-compose run --rm djangorest python manage.py makemigrations principal
+  * $ sudo docker-compose run --rm djangorest python manage.py migrate
+  * $ sudo docker-compose up
+
+* Proceso definido para las entregas: Para las entregas de cada Milestone mostrábamos la parte del proyecto que en ese momento estaba más avanzada cogiéndola desde GitHub
+
+* Política de nombrado e identificación de los entregables: Para el nombrado de las versiones estables de nuestro proyecto lo haremos por su fecha de liberación, es decir, si liberamos el proyecto el 11/01/2018 se llamará "autenticacion 20180111"
 ## Mapa de herramientas
 se dará un esquema de cómo se conectan las herramientas que se usan en el proyecto, qué relaciones tienen o qué relaciones propondría añadir. No olvide explicar bien el mapa de herramientas. Se trata del mapa de herramientas de gestión de la configuración. El mapa de herramientas que se usen para el desarrollo (como bases de datos u otros) no es necesario que aparezca aquí.
 
