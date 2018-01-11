@@ -91,7 +91,8 @@ En términos generales el rol que ha desempeñado cada miembro del grupo ha sido
 * Damián: Encargado de las plantillas del proyecto y de la implementación de Travis.
 
 Cabe destacar que algunos miembros han participado en los roles de otros miembros para ofrecer su ayuda.
-Con respecto al registro del tiempo dedicado en cada tarea utilizamos Toggl, además de registrar el tiempo para tareas extras relacionadas con nuestro proyecto como la de familiarizarse con el entorno de trabajo, resolución de problemas encontrados, etc.
+
+Con respecto al registro del tiempo dedicado en cada tarea utilizamos Toggl.
 
 ## Entorno de desarrollo
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo.
