@@ -84,6 +84,7 @@ El subsistema ofrece la opción de si a un usuario se le olvidó la clave poder 
 
 ## Planificación del proyecto
 Para la planificación del proyecto hemos realizado al principio de cada Milestone una reunión para poner en común todas las tareas a realizar en ese Milestone, asignarlas a los miembros del equipo para que finalmente que el coordinador del grupo las suba como issue en GitHub.
+Con respecto al registro del tiempo dedicado en cada tarea utilizamos Toggl, además de registrar el tiempo para tareas extras relacionadas con nuestro proyecto como la de familiarizarse con el entorno de trabajo, resolución de problemas encontrados, etc.
 
 ## Entorno de desarrollo
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo.
