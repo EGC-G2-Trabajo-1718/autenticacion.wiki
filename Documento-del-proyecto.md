@@ -83,7 +83,13 @@ El subsistema ofrece la opción de si a un usuario se le olvidó la clave poder 
 
 
 ## Planificación del proyecto
-Para la planificación del proyecto hemos realizado al principio de cada Milestone una reunión para poner en común todas las tareas a realizar en ese Milestone, asignarlas a los miembros del equipo para que finalmente que el coordinador del grupo las suba como issue en GitHub.
+Para la planificación del proyecto hemos realizado al principio de cada Milestone una reunión para poner en común todas las tareas que hay que realizar en ese Milestone. Seguidamente se asignan a los miembros del equipo para que finalmente que el coordinador del grupo las suba como issue en GitHub.
+En términos generales el rol que ha desempeñado cada miembro del grupo ha sido el siguiente:
+* Jose Ángel: Coordinador del proyecto, encargado del despliegue del sistema, de la configuración con la BD y responsable de la rama master.
+* Tania: Encargada de la implementación de la API del proyecto.
+* Jose Carlos: Encargado de la implementación de la API del proyecto.
+* Damián: Encargado de las plantillas del proyecto y de la implementación de Travis.
+Cabe destacar que algunos miembros han participado en los roles de otros miembros para ofrecer su ayuda.
 Con respecto al registro del tiempo dedicado en cada tarea utilizamos Toggl, además de registrar el tiempo para tareas extras relacionadas con nuestro proyecto como la de familiarizarse con el entorno de trabajo, resolución de problemas encontrados, etc.
 
 ## Entorno de desarrollo
