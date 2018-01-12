@@ -109,11 +109,16 @@ se explicarán los procesos, técnicas y herramientas para la gestión del códi
 
 * Guía de cómo y cuándo hacer commits: de enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
 * Usage model del repositorio: ¿cómo se gestiona el repositorio?
-## Gestión de la construcción e integración continua
-se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
 
-* Proceso de integración continua que usa
-* Herramientas está usando para dar soporte a ese proceso
+## Gestión de la construcción e integración continua
+Nuestra aplicación va  a ser desplegada en un servidor remoto, por lo que para la integración continua usaremos Travis CI.
+El funcionamiento de Travis CI es recoger el código de nuestra aplicación , lo compila y realiza una serie de test para probar el correcto funcionamiento.
+Seguimos una serie de pasos para configurarlo.
+Nos registramos en la página oficial y luego integración nos dio permisos para el repositorio en común EGC-G2-Trabajo-1718 donde esta nuestro repositorio Autenticacion para poder hacer las pruebas pertinentes.
+Una vez tengamos los permisos, debemos crear un archivo llamado .travis.yml en la raíz de nuestro proyecto, donde contiene una serie de comando para hacer funcionar los test.
+Integración nos dio una plantilla donde solamente debíamos añadir el lenguaje, la versión y el script de las pruebas de nuestro proyecto.
+
+
 ## Gestión de liberaciones, despliegue y entregas
 se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
 
