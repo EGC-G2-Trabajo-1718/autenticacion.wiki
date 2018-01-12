@@ -134,7 +134,21 @@ se explicarán los procesos, técnicas y herramientas para la gestión de las li
 
 * Política de nombrado e identificación de los entregables: Para el nombrado de las versiones estables de nuestro proyecto lo haremos por su fecha de liberación, es decir, si liberamos el proyecto el 11/01/2018 se llamará "autenticacion 20180111"
 ## Mapa de herramientas
-se dará un esquema de cómo se conectan las herramientas que se usan en el proyecto, qué relaciones tienen o qué relaciones propondría añadir. No olvide explicar bien el mapa de herramientas. Se trata del mapa de herramientas de gestión de la configuración. El mapa de herramientas que se usen para el desarrollo (como bases de datos u otros) no es necesario que aparezca aquí.
+Todos los grupos hemos utilizado la wiki de la asignatura de EGC, por lo que todos tenemos una base en común donde describiremos las características del proyecto. 
+Nuestro grupo ha realizado el proyecto desde cero en Python.
+Para la gestión de código fuente hemos utilizado git como gestor de GitHub para alojar el código del proyecto. 
+Todos los grupos tenemos un repositorio común llamado EGC-G2-Trabajo-1718
+En este repositorio solo los coordinadores de cada grupo tienen acceso. 
+De este repositorio sale otro repositorio para cada grupo (EGC-G2-Trabajo-1718/subsistema), donde subsistema es el subsistema que ha elegido cada grupo para la aplicación online de votos.
+Nosotros nos hemos organizado de tal forma que tenemos una rama cada integrante y solo el coordinador puede subirlo a master.
+Para la incidencias se utiliza GitHub mediante el modulo “issues”.
+Hemos preparado una maquina virtual con la configuración preparada para que el proyecto funcione. Las herramientas principales son:
+* Docker
+* Lenguaje/Herramienta: Plugin para Eclipse Neon.3 (4.6.3) de Python 2.7, Django 1.11, Django REST API
+* Sistema de gestión de bibliotecas: pip
+* Bibliotecas: MySQL, Django REST API
+* Necesita Base de datos: Sí (MySQL)
+
 
 ## Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
