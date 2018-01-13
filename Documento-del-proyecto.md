@@ -100,7 +100,8 @@ El entorno de desarrollo que hemos utilizado es Eclipse Neón junto con Django R
 -Primero, se debe descargar de internet Python 2.7 e instalarlo en la carpeta c:\Python27 puede hacerlo en la siguiente url: https://www.python.org/download/releases/2.7.7/
 
 -Segundo, en Windows , ir a Equipo (botón derecho) > Propiedades > Configuración avanzada del sistema > Variables de entorno… > En Variables del sistema Editar la variable Path (añadir ;C:\Python27\Scripts)  .Se debe descargar de internet el archivo get-pip.py (saldrá un texto, deberá ‘guardarlo como’ para descargarlo), puede hacerlo en la siguiente url: https://pip.pypa.io/en/stable/installing/ y ejecutar en cmd, en el directorio donde descargarmos el archivo anterior, ‘get-pip.py’
- -Por último y después de instalar pip, por cmd y aconsejablemente en el directorio donde tenemos el proyecto escribimos ‘pip install’ seguido de los siguientes comandos:
+
+-Por último y después de instalar pip, por cmd y aconsejablemente en el directorio donde tenemos el proyecto escribimos ‘pip install’ seguido de los siguientes comandos:
 -	django==1.11
 -	djangorestframework==3.7.3
 -	django-rest-auth==0.9.2
@@ -139,6 +140,7 @@ No siempre se podrá poner el pie del commit, ya que no siempre está relacionad
 El commit se puede realizar a dos ramas:
 -	Mi propia rama: cada componente del grupo tiene su rama propia, además de dos ramas más que son dev (desarrollo) y master. Si lo subo a mi rama es que no ha habido una característica completa y funcional añadida (por parte del desarrollo) o modificación en archivos importantes como Dockerfiles para que funcione el despliegue.
 -	Rama dev: si se sube aquí es porque se tiene una nueva funcionalidad completa o modificación correcta en archivos importantes para el proyecto.
+
 Una vez algo está en dev, el coordinador del grupo es el encargado de pasarlo a master cuando compruebe que efectivamente todo está correcto en los archivos de la rama dev.
 
 
