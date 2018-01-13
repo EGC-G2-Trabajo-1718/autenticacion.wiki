@@ -95,7 +95,32 @@ Cabe destacar que algunos miembros han participado en los roles de otros miembro
 Con respecto al registro del tiempo dedicado en cada tarea utilizamos Toggl.
 
 ## Entorno de desarrollo
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo.
+El entorno de desarrollo que hemos utilizado es Eclipse Neón junto con Django REST Framework en la versión Neon.3 Release (4.6.3), es interesante decir que utilizamos Python 2.7 como plugin de Eclipse y como biblioteca pip.
+
+-Primero, se debe descargar de internet Python 2.7 e instalarlo en la carpeta c:\Python27 puede hacerlo en la siguiente url: https://www.python.org/download/releases/2.7.7/
+
+-Segundo, en Windows , ir a Equipo (botón derecho) > Propiedades > Configuración avanzada del sistema > Variables de entorno… > En Variables del sistema Editar la variable Path (añadir ;C:\Python27\Scripts)  .Se debe descargar de internet el archivo get-pip.py (saldrá un texto, deberá ‘guardarlo como’ para descargarlo), puede hacerlo en la siguiente url: https://pip.pypa.io/en/stable/installing/ y ejecutar en cmd, en el directorio donde descargarmos el archivo anterior, ‘get-pip.py’
+ -Por último y después de instalar pip, por cmd y aconsejablemente en el directorio donde tenemos el proyecto escribimos ‘pip install’ seguido de los siguientes comandos:
+-	django==1.11
+-	djangorestframework==3.7.3
+-	django-rest-auth==0.9.2
+-	django-allauth==0.34.0
+-	numpy==1.13.3
+-	pytz==2017.3
+
+Ahora vamos con la instalación de PyDev que será nuestro IDE para Python en Eclipse. (Importante: PyDev requiere Java 8 y Eclipse 4.6 (Neon) para soportar Python 2.6 o superior) 
+
+
+Para la instalación de PyDev seguimos el siguiente enlace: http://www.pydev.org/manual_101_install.html
+Para comprobar que se instaló bien hacemos lo siguiente:
+-	Ir a 'window > preferences' y comprobar si hay una opción PyDev. Configurar el intérprete de Python 2.7 1. Ir a window > preferences > PyDev > Interpreter – Python
+
+-	Elegir el intérprete que hemos instalado, para ello basta pulsar Auto Config El Auto Config intentará encontrarlo (python.exe) en PATH, pero puede fallar, si asi es usted deberá digirirlo a la ruta donde se instaló el Python.exe
+
+-	Los paths se encuentran en SYSTEM PYTHONPATH. El System libs debe contener al menos los directorios Lib y Lib/site-packages. 
+
+-	Pulsar Aceptar.
+
 
 # Gestión del cambio, incidencias y depuración
 se describirá el proceso de gestión de incidencias, cambio y depuración que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso.
@@ -105,10 +130,17 @@ La gestión de incidencias debería contener explícitamente dos apartados. Uno 
 Cuando una incidencia esté relacionada con un commit, señalar el commit dentro de la propia incidencia y viceversa.
 
 ## Gestión del código fuente
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
+La gestión del código de nuestro proyecto la hacemos a través de Git, ya sea por comandos o por su interfaz (hemos llegado a utilizar GitHub Desktop y GitKraken, llegamos a utilizar este último porque nos daba más facilidad a la hora de ver archivos en conflictos)
+Para realizar un commit en nuestro proyecto debe de haber corregido, eliminado, añadido u optimizado algún archivo, ya sea archivo de desarrollo, integración, etc. La estructura para realizar un commit es la siguiente: 
+Título del commit: tipo: aquí ponemos el título
+Cuerpo del commit: aquí describimos el commit.
+Pie del commit: Closes #<número de la incidencia en GitHub>
+No siempre se podrá poner el pie del commit, ya que no siempre está relacionado con alguna incidencia.
+El commit se puede realizar a dos ramas:
+-	Mi propia rama: cada componente del grupo tiene su rama propia, además de dos ramas más que son dev (desarrollo) y master. Si lo subo a mi rama es que no ha habido una característica completa y funcional añadida (por parte del desarrollo) o modificación en archivos importantes como Dockerfiles para que funcione el despliegue.
+-	Rama dev: si se sube aquí es porque se tiene una nueva funcionalidad completa o modificación correcta en archivos importantes para el proyecto.
+Una vez algo está en dev, el coordinador del grupo es el encargado de pasarlo a master cuando compruebe que efectivamente todo está correcto en los archivos de la rama dev.
 
-* Guía de cómo y cuándo hacer commits: de enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Usage model del repositorio: ¿cómo se gestiona el repositorio?
 
 ## Gestión de la construcción e integración continua
 Nuestra aplicación va  a ser desplegada en un servidor remoto, por lo que para la integración continua usaremos Travis CI.
