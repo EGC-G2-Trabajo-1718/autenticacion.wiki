@@ -185,7 +185,15 @@ Hemos preparado una maquina virtual con la configuración preparada para que el 
 
 
 ## Ejercicio de propuesta de cambio
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
+Nuestro cambio será añadir un atributo más al modelo Usuario como prueba del proceso que se debería realizar. Los pasos a seguir serían:
+
+- El coordinador del grupo asigna una issue en github con lo que se debe realizar y se la asigna al responsable (en este caso sería un responsable de desarrollo)
+
+- El componente del grupo responsable de esta issue recibirá el aviso de que se le a asignado dicha issue por el correo que tenga asignado en github.
+
+-El desarrollador deberá hacer un merge con la rama master, si es que no tiene dicha versión ya, y empezará a trabajar en dicha issue. Mientras esta desarrollando pueden aparecerle errores con lo que primero se mira en las issues finalizadas por si ese mismo error estuviera ahi resuelto, si no estuviera, debería de hacer una nueva issue con dicho error. (Y cuando se llegara a resolver dar la solución y cerrar la issue)
+
+-Una vez esta comprobado que se funciona por el desarrollador, se realiza un merge a la rama dev, donde el coordinador hará la última comprobación de dicha mejora para ver si es apta para ir a la rama master.
 
 ## Conclusiones y trabajo futuro
 Con el presente trabajo hemos aprendido principalmente a trabajar de forma coordinada con un gran número de personas, pues no solamente hemos tenido que trabajar codo a codo todos los miembros del grupo, sino que también hemos tenido que ponernos de acuerdo con el resto de grupos de la clase.
